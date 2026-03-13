@@ -1,0 +1,9 @@
+# Ignore all virtual environments in any sub-folder
+**/.venv/
+**/__pycache__/
+
+# Ignore project metadata
+**/*.egg-info/
+
+# Ignore specific large files
+**/*.parquet
